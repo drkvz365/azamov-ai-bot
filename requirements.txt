@@ -1,0 +1,16 @@
+# A'zamov AI Bot — Dependencies
+
+# Telegram Bot Framework
+aiogram==3.13.1
+
+# Async SQLite
+aiosqlite==0.20.0
+
+# HTTP Client (for Groq API)
+httpx==0.27.2
+
+# Environment variables
+python-dotenv==1.0.1
+
+# Async support (usually bundled, but explicit)
+asyncio==3.4.3
